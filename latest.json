@@ -1,10 +1,10 @@
 {
  "format": 1,
- "pack": "7355b387a6e1",
- "made": "2026-12-05T19:48:08Z",
+ "pack": "26ff699db883",
+ "made": "2026-12-06T07:29:40Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "1.261206.044734",
+ "gongblemon": "1.261206.154227",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -285,6 +285,13 @@
    "sha512": "d98deec79eefb8e0c8ddda7def8a46f4c66402a213da5242f8ff029f43b844e68914fa31af3c8aed646d131ee9bfac3a63032df399b1f76cc99b5c312f32df24",
    "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar",
    "project": "lMYIHZNH"
+  },
+  {
+   "file": "createbigcannons-5.11.7+mc.1.21.1.jar",
+   "size": 3771506,
+   "sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d",
+   "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar",
+   "project": "GWp4jCJj"
   },
   {
    "file": "createcobblemonballsoverhaul-0.0.4.jar",
@@ -693,13 +700,6 @@
    "project": "CVT4pFB2"
   },
   {
-   "file": "memory-leak-2.1.0+mc1.21.1-neoforge.jar",
-   "size": 26210,
-   "sha512": "10c59f21707f4073158cc90ad82af0d1ea1af876bb9429f2cf576d22dd3da5cb55419f7447004e27b156be76eac70c62108186a62d5b56e3bb148059aaf6ca73",
-   "url": "https://cdn.modrinth.com/data/Aqk3l0pH/versions/xAUy7g1S/memory-leak-2.1.0%2Bmc1.21.1-neoforge.jar",
-   "project": "Aqk3l0pH"
-  },
-  {
    "file": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
    "size": 347249,
    "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
@@ -859,6 +859,13 @@
    "sha512": "1b01b52e26739a0584c805c9cbcbdb12b6fe26f5925c76564ec8319ca9985651d766881a1e1eb8de12ab8cfed54d83d1a751877e6aece0beec67003713c3402c",
    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6%2Bmc1.21.1.jar",
    "project": "Bh37bMuy"
+  },
+  {
+   "file": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+   "size": 76369,
+   "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
+   "url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar",
+   "project": "B3pb093D"
   },
   {
    "file": "sable-neoforge-1.21.1-2.0.6.jar",
@@ -1067,6 +1074,9 @@
  "old": {
   "AllTheMons [R5.0].jar": 13992464,
   "CarryOnAeroCompat-1.21.1-1.1.1.jar": -1,
+  "CraterLib-Neoforge-1.21-3.1.3.jar": -1,
+  "SimpleDiscordLink-Universal-3.4.5.jar": -1,
+  "memory-leak-2.1.0+mc1.21.1-neoforge.jar": 26210,
   "ysm-2.6.5-neoforge+mc1.21.1-release.jar": -1
  },
  "extra": []
