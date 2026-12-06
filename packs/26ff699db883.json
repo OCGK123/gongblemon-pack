@@ -1,10 +1,10 @@
 {
  "format": 1,
  "pack": "26ff699db883",
- "made": "2026-12-06T07:29:40Z",
+ "made": "2026-12-06T14:36:49Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "1.261206.154227",
+ "gongblemon": "1.261206.232825",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -1079,5 +1079,70 @@
   "memory-leak-2.1.0+mc1.21.1-neoforge.jar": 26210,
   "ysm-2.6.5-neoforge+mc1.21.1-release.jar": -1
  },
- "extra": []
+ "extra": [],
+ "resourcepacks": [
+  {
+   "file": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+   "size": 321871,
+   "sha512": "40daf2d7bbccd19d38637adc2d14df1e16685aacd6c00af22d686b547d8df675246170137b7372139d34dcb9ad4c3f8606222bc771a85a335242c760254c99b3",
+   "url": "https://cdn.modrinth.com/data/slufHzC2/versions/4uyHvhnf/-1.21.2%20Fresh%20Moves%20v3.1%20%28With%20Animated%20Eyes%29.zip",
+   "project": "slufHzC2"
+  },
+  {
+   "file": "[V1.2] Original Pokemon Battle Music.zip",
+   "size": 93138424,
+   "sha512": "a932edcfc0d7edb9ed369a1b34e09aa530e21ed47276aae0caf86e63df746a1baf654fcccc5b28deaee668b809cac9230eac87b06277a8e6fbabb551e2e07cc7",
+   "url": "https://cdn.modrinth.com/data/60QZU8Md/versions/dLmsslxS/%5BV1.2%5D%20Original%20Pokemon%20Battle%20Music.zip",
+   "project": "60QZU8Md"
+  },
+  {
+   "file": "Better-Leaves-9.6.zip",
+   "size": 1977146,
+   "sha512": "793dacaca4c200656e8875195e42975ecb628af114e13aad2059368b51cf45f00280f86075368e9adf492e847718a9d593bdf481664e10cf1aa9628d2a51a8d6",
+   "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+   "project": "uvpymuxq"
+  },
+  {
+   "file": "Default-Dark-Mode-1.20.2+-2025.5.0.zip",
+   "size": 748843,
+   "sha512": "f13e861a306df9bf752026f5e4f8b52a84065657c6dd4a90c41d19cbd1f72304f55d5968daf228f3d364fc076db909dece26c0bc3e454ae8d74d78e447f7a0e7",
+   "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/S7URnfmp/Default-Dark-Mode-1.20.2%2B-2025.5.0.zip",
+   "project": "6SLU7tS5"
+  },
+  {
+   "file": "E19 Cobblemon Minimap Icons.zip",
+   "size": 47540729,
+   "sha512": "447effc7edfe944ea7aa829118ff64cf26525d7f3c41b5dedef3b3d08468c7a413ec2014a9b8ae73ec72b036d14b677ff40504e116e1e3dfc606cd92677a5f72",
+   "url": "https://cdn.modrinth.com/data/Va3BanZa/versions/14pJXgZZ/E19%20Cobblemon%20Minimap%20Icons.zip",
+   "project": "Va3BanZa"
+  },
+  {
+   "file": "Enchantment Outlines.zip",
+   "size": 2033368,
+   "sha512": "9f8983599e7408b137d9610721768c21a97e6848b46841dfc324631b51dd9761a9c5e3102937cf45a184c05d64a9a136f1d3f949d4a3565965acae1e4bafff50",
+   "url": "https://cdn.modrinth.com/data/A32gwfe8/versions/RZESSQH8/Enchantment%20Outlines.zip",
+   "project": "A32gwfe8"
+  },
+  {
+   "file": "Fast Better Grass.zip",
+   "size": 10928,
+   "sha512": "cc3641e82595f3e72f3075e7c5647fa4d65188c1d9e498be42e8169a03ccd71907fcb625d5ad51a9e8aabcd41e2ab56ec1e4f3be19dfdadff6c06c7736ae915c",
+   "url": "https://cdn.modrinth.com/data/dspVZXKP/versions/U9zNcnWW/Fast%20Better%20Grass.zip",
+   "project": "dspVZXKP"
+  },
+  {
+   "file": "FreshAnimations_v1.11.2_1.20+.zip",
+   "size": 742790,
+   "sha512": "e64c2fc73d2c61f6814d1223ac2a2bb1dda7ed55edb75efef23449475140a42ef2a490c4789f42e022eca96ffa6b50b63de70a2858fc7b257421b36aab5c10b3",
+   "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/HC1XRKGD/FreshAnimations_v1.11.2_1.20%2B.zip",
+   "project": "50dA9Sha"
+  },
+  {
+   "file": "NewGlowingOres-§6[Border]§r.zip",
+   "size": 344937,
+   "sha512": "29b9e71e9bc6473070ce2e73a3a9960170a6f1ef089459ffc93254067bc55d2ef4a65357848b433dca3a9a622909f9fd734c1f9dab3da68ae3448cddbf982a3c",
+   "url": "https://cdn.modrinth.com/data/oL18adaQ/versions/BG46xXmQ/NewGlowingOres-%C2%A76%5BBorder%5D%C2%A7r.zip",
+   "project": "oL18adaQ"
+  }
+ ]
 }
