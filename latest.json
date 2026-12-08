@@ -1,7 +1,7 @@
 {
  "format": 1,
- "pack": "b9d8c4c00f29",
- "made": "2026-12-08T13:15:03Z",
+ "pack": "9f5a43218bfa",
+ "made": "2026-12-08T13:16:54Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
  "gongblemon": "1.261208.220409",
@@ -19,13 +19,6 @@
    "sha512": "94724dd77d005f0a189c4843efcc2800cf3d3e01d1f1ac184c6f6ad7c921aec508e93fa0bfac0e641a74c1629d4e5e4d06b8c1a3e0d8e63f97db89b2f879c106",
    "url": "https://cdn.modrinth.com/data/9NM0dXub/versions/OWylG33I/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
    "project": "9NM0dXub"
-  },
-  {
-   "file": "aeroclaims-0.9.5.jar",
-   "size": 257220,
-   "sha512": "f4bffa672b51df643156a85b93442e046defb3f6d1b8ae3b38d652e7265b567ce4e312f58d3d421bfff39ef952c3073a86e903dc0c60eb806a3b544853faa358",
-   "url": "https://cdn.modrinth.com/data/CwZ8q37q/versions/GBQG9g6R/aeroclaims-0.9.5.jar",
-   "project": "CwZ8q37q"
   },
   {
    "file": "aeronauticscompat-1.1.3.jar",
@@ -131,13 +124,6 @@
    "sha512": "15aa6eb3ac072e3d3706a090b669fb9dddb3280c4833086d2ff06a33ddb3c22ad798b22d98bc9cf31ef682e24550c340b1360a840ec14cf0193a54680ae77ab9",
    "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/NS8rKDli/catchindicator-neoforge-3.1.1.jar",
    "project": "tpTcu2PM"
-  },
-  {
-   "file": "cbc_going_ballistic-0.3.3.jar",
-   "size": 214838,
-   "sha512": "5cdff917ad47a538998b4b0852185e91bf6c329133a294d0c0dc1b43b81568f38b03c7352e23abca4abf65e49960a513217eb8c691d640c4583976fe8d41d8c4",
-   "url": "https://cdn.modrinth.com/data/xxaCKdq3/versions/jZYqOybZ/cbc_going_ballistic-0.3.3.jar",
-   "project": "xxaCKdq3"
   },
   {
    "file": "chat_heads-0.15.7-neoforge-1.21.jar",
@@ -271,34 +257,6 @@
    "sha512": "a33283618a85bb39256d554de7ebae623ecf3c0024f949eb77f234378ec7ec5bedd573b33e55bb4a4ff9db718a2d3d24f179510d2063247087a98178b29c06b6",
    "url": "https://cdn.modrinth.com/data/aq9qUUQG/versions/jsZVY2a0/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
    "project": "aq9qUUQG"
-  },
-  {
-   "file": "create_aero_radar-0.1.1-1.21.1.jar",
-   "size": 160220,
-   "sha512": "743fb4f8051eb1f361455e125383e67b7681e979d082f75b89fc3c4f1c818727651a6962274edf56aaf8dbcef567ca74d85ae0ea69a52dfdfd51c91afad88da6",
-   "url": "https://cdn.modrinth.com/data/Gxj4Ihed/versions/uDnC1TSw/create_aero_radar-0.1.1-1.21.1.jar",
-   "project": "Gxj4Ihed"
-  },
-  {
-   "file": "create_aeronautics_transmission_linkage-0.2.9.jar",
-   "size": 736565,
-   "sha512": "da593d7462f100abe6b5ce2ddb661228433890dda1c66d87cbf0eff4f97637c102cd9f12be1d9e40e967e17b35a28d10a41fdfea571c2dc64be8d28eb2d5ace5",
-   "url": "https://cdn.modrinth.com/data/Y1dq5ioE/versions/WoUjC6d4/create_aeronautics_transmission_linkage-0.2.9.jar",
-   "project": "Y1dq5ioE"
-  },
-  {
-   "file": "create_cheese_factory-1.5.1-neoforge-1.21.1.jar",
-   "size": 365693,
-   "sha512": "59ed6d82856fc14cc61662b3705887f8a20209ac5eca710bcaf438f503e02d4e8a6b2bd9aa78d1f4741bc168b60ef764166ef57cfee558782a2be9906d45305d",
-   "url": "https://cdn.modrinth.com/data/mdJuXlKN/versions/nCBJh4ds/create_cheese_factory-1.5.1-neoforge-1.21.1.jar",
-   "project": "mdJuXlKN"
-  },
-  {
-   "file": "create_radar-5.1.3-1.21.1.jar",
-   "size": 5736688,
-   "sha512": "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a",
-   "url": "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar",
-   "project": "BLu2Yqfq"
   },
   {
    "file": "create_sophback_compat-1.0.jar",
@@ -462,13 +420,6 @@
    "project": "NNAgCjsB"
   },
   {
-   "file": "extra_copycats-1.0.2.jar",
-   "size": 105281,
-   "sha512": "18c1957861729572dc90f03c3227c83d168692075ce79487476499cd61fdb7e1bc51f7589c7ebb07e20a27a84f17eddccf158a57a2a8dad95bf1034df23483a1",
-   "url": "https://cdn.modrinth.com/data/KEG1fY2H/versions/xDN9lyTb/extra_copycats-1.0.2.jar",
-   "project": "KEG1fY2H"
-  },
-  {
    "file": "FarmersDelight-1.21.1-1.3.4.jar",
    "size": 3160490,
    "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
@@ -481,13 +432,6 @@
    "sha512": "aeb3a94cfd8076c9ab22e36b72178ea1baeb28aae23f820687acc8a3c341e0115b08fe51933c873d4c89894c86cdd485aa95649c4aa5f8b1fb1e26797f16eead",
    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/SNWnJAqf/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
    "project": "9mtu0sUO"
-  },
-  {
-   "file": "fastitems-neoforge-1.1.0-neoforge+1.21.jar",
-   "size": 70428,
-   "sha512": "1953a5d61ec51b23620caaddc31689a8a004dce71626c87fbc3e7477f8fba008654b5528e60adf6d27e1dc2397434998d9c303857cf8b9b4e6084a28bc2cc806",
-   "url": "https://cdn.modrinth.com/data/H80QSt2v/versions/aNSTW6yz/fastitems-neoforge-1.1.0-neoforge%2B1.21.jar",
-   "project": "H80QSt2v"
   },
   {
    "file": "ferritecore-7.0.3-neoforge.jar",
@@ -768,13 +712,6 @@
    "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
    "project": "7tEfOcA7"
-  },
-  {
-   "file": "midnightlib-neoforge-1.10.0+1.21.1.jar",
-   "size": 64794,
-   "sha512": "9586940ec144452577455b61fd7c9f7ee123044a47255f9425be1bfcd4e842d5902b66c7f5546540281cad8c12e30d38fc29e8fb3aa3cb592ed13ff430316e68",
-   "url": "https://cdn.modrinth.com/data/codAaoxh/versions/vcVnfiCM/midnightlib-neoforge-1.10.0%2B1.21.1.jar",
-   "project": "codAaoxh"
   },
   {
    "file": "missingmons-cobblemon-3.6.1.jar",
