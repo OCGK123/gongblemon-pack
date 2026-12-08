@@ -1,10 +1,10 @@
 {
  "format": 1,
- "pack": "b9d8c4c00f29",
- "made": "2026-12-08T13:22:04Z",
+ "pack": "403eaf75acda",
+ "made": "2026-12-08T22:20:52Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "1.261208.220409",
+ "gongblemon": "1.261209.071414",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -294,6 +294,13 @@
    "project": "mdJuXlKN"
   },
   {
+   "file": "create_generators-1.2.5-neoforge-1.21.1.jar",
+   "size": 215204,
+   "sha512": "8085cfd285e090b80e8a3724314620cb2ff7bc21a8bbb29b8397ccdbfccefb2b24215e1e609fc7a5e9a211767447156647b02c83fb00366a4f4eadf4e4a61cac",
+   "url": "https://cdn.modrinth.com/data/aeW9oim1/versions/V6LRJNSI/create_generators-1.2.5-neoforge-1.21.1.jar",
+   "project": "aeW9oim1"
+  },
+  {
    "file": "create_radar-5.1.3-1.21.1.jar",
    "size": 5736688,
    "sha512": "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a",
@@ -348,6 +355,13 @@
    "sha512": "1ff64dd3157968aa4c33c6fa2d18422f245fd59885c7c898c6836ff3a3ff9cfc583c5cf26f52ea6d8273569ecc56349703d8b05bc63962b463fcedf8c29fdcb6",
    "url": "https://cdn.modrinth.com/data/aXSKKweV/versions/mEtG7FfP/createcobblemonballsoverhaul-0.0.4.jar",
    "project": "aXSKKweV"
+  },
+  {
+   "file": "createdeco-2.1.3.jar",
+   "size": 3328498,
+   "sha512": "c536662f9d47ad57a37419165ded14835b23ad6c3e82a920298ecd7ee074244b0b6062ef9cc7ea4501ddd35919a840faccd7fc64e43eb8df31e12076681c3c0d",
+   "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+   "project": "sMvUb4Rb"
   },
   {
    "file": "createdieselgenerators-1.21.1-1.3.16.jar",
