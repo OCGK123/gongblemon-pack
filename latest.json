@@ -1,10 +1,10 @@
 {
  "format": 1,
- "pack": "85b3043f4231",
- "made": "2026-12-12T06:48:59Z",
+ "pack": "3162a13f6e13",
+ "made": "2026-12-12T20:08:11Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "1.261212.153328",
+ "gongblemon": "1.261213.045203",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -567,6 +567,13 @@
    "project": "Aqlf1Shp"
   },
   {
+   "file": "FramedBlocks-10.6.3.jar",
+   "size": 4306766,
+   "sha512": "2ee94e3591e4b117d4dcece53e411788f89a1e752867af54ff56e9dac2391a3a1663489430fe706de820153bdf1ae6fda1bc01fe050ef5386cf01fc1d9b96917",
+   "url": "https://cdn.modrinth.com/data/wbgfS34j/versions/5g0Yxvfb/FramedBlocks-10.6.3.jar",
+   "project": "wbgfS34j"
+  },
+  {
    "file": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
    "size": 2392720,
    "sha512": "7ea074ac2bee3471a213ed6e55d3beafded16631ea517ecbc6711324f6af82b697c9d391aaadcefff67eda13d5dcc2bfb5011373c73a7015761060b6d89cf15c",
@@ -950,6 +957,20 @@
    "sha512": "fc00450fb6c95ec1779021bdc726122dacb5915c6baddaacc981cd221b01b8db35f2a0dfde5d6fa6766d877266dc82f58854f571ea53cc5c4d468b80e1548a5f",
    "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
    "project": "gedNE4y2"
+  },
+  {
+   "file": "powerchip-2.1.0.jar",
+   "size": 152547,
+   "sha512": "58fa7fb46a54a549ddb9ac83bab021c609c90b0b6d61e48510a75f2c4043992e69367fff2f6d4a0226c6d25034e55233bcd01a1798ad86777a068523ffdf9335",
+   "url": "https://cdn.modrinth.com/data/xjCy9IA8/versions/SGG3pI7R/powerchip-2.1.0.jar",
+   "project": "xjCy9IA8"
+  },
+  {
+   "file": "powergrid-mc1.21.1-0.6.0.1.jar",
+   "size": 7905734,
+   "sha512": "947ac20357e5f1529973cff59e7e4d1de6f7ecc2c50adb18febc678017e81bc20d010c459eaddb23351689c9a7adb4329dc452dfa4b4ef535f0d3b608e51dd9c",
+   "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/IhWvpljS/powergrid-mc1.21.1-0.6.0.1.jar",
+   "project": "eWiBLJ9R"
   },
   {
    "file": "Prism-1.21.1-neoforge-1.0.11.jar",
