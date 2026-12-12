@@ -1,10 +1,10 @@
 {
  "format": 1,
  "pack": "3162a13f6e13",
- "made": "2026-12-12T20:08:11Z",
+ "made": "2026-12-12T20:38:46Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "1.261213.045203",
+ "gongblemon": "1.261213.052651",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
