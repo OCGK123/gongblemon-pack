@@ -1,10 +1,10 @@
 {
  "format": 1,
- "pack": "f374998d86df",
- "made": "2026-12-28T04:51:53Z",
+ "pack": "6a21d09686bb",
+ "made": "2026-12-28T09:51:55Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "2.261228.131918",
+ "gongblemon": "2.261228.183222",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -1280,6 +1280,13 @@
    "sha512": "793dacaca4c200656e8875195e42975ecb628af114e13aad2059368b51cf45f00280f86075368e9adf492e847718a9d593bdf481664e10cf1aa9628d2a51a8d6",
    "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
    "project": "uvpymuxq"
+  },
+  {
+   "file": "CCC_1.8.4.zip",
+   "size": 13509250,
+   "sha512": "fceaffa9fd2b44946efb240ecc969865af7d50020e92ac2f55e90428a2e1ab9a3aed59648e4aa4a00dc8d27e4f1f36cf734a80814fcdf410aa5d9d9d156644b1",
+   "url": "https://cdn.modrinth.com/data/qoL4kNxC/versions/lnsJl8XN/CCC_1.8.4.zip",
+   "project": "qoL4kNxC"
   },
   {
    "file": "Default-Dark-Mode-1.20.2+-2025.5.0.zip",
