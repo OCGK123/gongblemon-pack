@@ -1,10 +1,10 @@
 {
  "format": 1,
- "pack": "3162a13f6e13",
- "made": "2026-12-12T20:38:46Z",
+ "pack": "f374998d86df",
+ "made": "2026-12-28T04:51:53Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "1.261213.052651",
+ "gongblemon": "2.261228.131918",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -301,10 +301,10 @@
    "project": "Y1dq5ioE"
   },
   {
-   "file": "create_bitterballen+1.21.1-1.0.4.jar",
-   "size": 396179,
-   "sha512": "4446713ce2211907d4fc4e12f68176b06cd36d869ae783c982418c63ce77953c16533fe68eb102d31f07ff1c364c6383f4c0a940a0bf5a781227ba96fce4810e",
-   "url": "https://cdn.modrinth.com/data/16DuAG4k/versions/ivtKd3YL/create_bitterballen%2B1.21.1-1.0.4.jar",
+   "file": "create_bitterballen+1.21.1-1.1.1.jar",
+   "size": 1156149,
+   "sha512": "5738c880d98b2915e4031ee42b929e5de8be6012ab97137be2277b002a95c5f0a7cc593ef3ccb31a7dd005c98412a9fbc496cc51cb0fbe4a887460892cec5eb3",
+   "url": "https://cdn.modrinth.com/data/16DuAG4k/versions/Uk83WXsE/create_bitterballen%2B1.21.1-1.1.1.jar",
    "project": "16DuAG4k"
   },
   {
@@ -427,10 +427,10 @@
    "project": "RYJzdkDr"
   },
   {
-   "file": "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
-   "size": 1245564,
-   "sha512": "1fe17027412d408241c834e42254077502b15aa85d48459e8193a93b79a49b8f5fb182be61b4d73a0a9c907778d0971ed483f214f37733080eebd788f3bf99a0",
-   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/7vkRUaIC/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+   "file": "CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
+   "size": 1245678,
+   "sha512": "4e37c7729a0d01e937a61ef328a851d14d4c397f27419328a50ce5eaa110155fe72a2eb54bc03060ffe735e671b40213996dde4394338de3dfbc2673b533ed86",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/Z1K0Wxbf/CreativeCore_NEOFORGE_v2.13.59_mc1.21.1.jar",
    "project": "OsZiaDHq"
   },
   {
@@ -1250,8 +1250,12 @@
   "AllTheMons [R5.0].jar": 13992464,
   "CarryOnAeroCompat-1.21.1-1.1.1.jar": -1,
   "CraterLib-Neoforge-1.21-3.1.3.jar": -1,
+  "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar": 1245564,
   "SimpleDiscordLink-Universal-3.4.5.jar": -1,
+  "create_bitterballen+1.21.1-1.0.4.jar": 396179,
   "memory-leak-2.1.0+mc1.21.1-neoforge.jar": 26210,
+  "powerchip-2.1.2.jar": -1,
+  "powergrid-mc1.21.1-0.6.2.jar": -1,
   "ysm-2.6.5-neoforge+mc1.21.1-release.jar": -1
  },
  "extra": [],
