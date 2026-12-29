@@ -1,10 +1,10 @@
 {
  "format": 1,
- "pack": "6a21d09686bb",
- "made": "2026-12-28T09:51:55Z",
+ "pack": "ff7144e7e42f",
+ "made": "2026-12-29T00:26:03Z",
  "minecraft": "1.21.1",
  "loader": "neoforge",
- "gongblemon": "2.261228.183222",
+ "gongblemon": "2.261229.091310",
  "mods": [
   {
    "file": "accessories-neoforge-1.1.0-beta.54+1.21.1.jar",
@@ -343,10 +343,10 @@
    "project": "BAEkFrvn"
   },
   {
-   "file": "create_submarine-3.3.0.jar",
-   "size": 8109785,
-   "sha512": "df2cf8242deaf7954f146fd8571000b654f0660e78e52bd1888bdd13aef4ed658dfabd89741e914313d746b0b5b7f78acfd02642f8718b51593bb6ec38b308de",
-   "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/8CV1LRTl/create_submarine-3.3.0.jar",
+   "file": "create_submarine-3.4.8.jar",
+   "size": 12435647,
+   "sha512": "5e573aee265da263ddf183dc809c5ccb4fdd2b9d66663ba1edde17df8152ee3cae65d7c89f756282bdf4bdce4d87c607df8eeccd20354a069aef95ca3ee2e6c7",
+   "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar",
    "project": "mva5q4qZ"
   },
   {
@@ -1050,7 +1050,7 @@
    "project": "3w6lq0GG"
   },
   {
-   "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "file": "sodium-for-neoforge-0.8.13+mc1.21.1.jar",
    "size": 1292934,
    "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
@@ -1253,9 +1253,11 @@
   "CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar": 1245564,
   "SimpleDiscordLink-Universal-3.4.5.jar": -1,
   "create_bitterballen+1.21.1-1.0.4.jar": 396179,
+  "create_submarine-3.3.0.jar": 8109785,
   "memory-leak-2.1.0+mc1.21.1-neoforge.jar": 26210,
   "powerchip-2.1.2.jar": -1,
   "powergrid-mc1.21.1-0.6.2.jar": -1,
+  "sodium-neoforge-0.8.13+mc1.21.1.jar": 1292934,
   "ysm-2.6.5-neoforge+mc1.21.1-release.jar": -1
  },
  "extra": [],
